@@ -3,7 +3,7 @@ import streamlit as st
 # PAGE CONFIGURATION
 st.set_page_config(
     page_title="Personal Python Chatbot",
-    page_icon="🐍",
+    page_icon="",
     layout="wide"
 )
 
