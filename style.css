@@ -313,3 +313,17 @@ section[data-testid="stSidebar"] button {
 [data-testid="stCodeBlock"] * {
     text-shadow: none !important;
 }
+/* Hide Streamlit toolbar */
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+/* Hide Streamlit header */
+[data-testid="stHeader"] {
+    display: none !important;
+}
+
+/* Hide deploy and decoration elements */
+[data-testid="stDecoration"] {
+    display: none !important;
+}
