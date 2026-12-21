@@ -175,7 +175,7 @@ if "question_count" not in st.session_state:
 # SIDEBAR
 with st.sidebar:
 
-    st.markdown("##  Python Bot")
+    st.markdown("##Python Bot")
 
     st.markdown("---")
 
@@ -264,15 +264,15 @@ st.markdown(
 
 
 # QUICK TOPIC BUTTONS
-st.markdown("### 💡 Explore Python Concepts")
+st.markdown("### Explore Python Concepts")
 
 col1, col2, col3, col4 = st.columns(4)
 
 quick_topics = [
-    (" Python Basics", "python"),
-    ("📦 Data Structures", "list"),
-    ("🔁 Loops", "loop"),
-    ("⚙️ Functions", "function")
+    ("Python Basics", "python"),
+    ("Data Structures", "list"),
+    ("Loops", "loop"),
+    ("Functions", "function")
 ]
 
 for column, (label, keyword) in zip(
@@ -385,7 +385,7 @@ if question:
 st.markdown(
     """
     <div class="footer">
-        <p> Personal Python Chatbot</p>
+        <p>Personal Python Chatbot</p>
         <p>Designed to make Python learning simple and interactive.</p>
         <p>Made with Python, Streamlit, HTML and CSS.</p>
     </div>
