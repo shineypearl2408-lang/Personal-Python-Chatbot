@@ -1,4 +1,4 @@
-[# Personal Python Question-Answering Chatbot
+# Personal Python Question-Answering Chatbot
 
 ### An Interactive Python Learning Assistant Using Python and Streamlit
 
@@ -104,6 +104,3 @@ Users can access the chatbot through the deployed website without installing Pyt
 **Source Code:** GitHub
 
 ---
-
-*Developed as an educational project to explore Python programming, text processing and interactive chatbot development.*
-](https://ai-python-chatbot-jzs6kdtmpjcacpvxe3cmml.streamlit.app/)
